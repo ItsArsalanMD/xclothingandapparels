@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us | X Clothing's-N-Apparels</title>
+    <meta name="description"
+        content="Learn more about X Clothing's-N-Apparels, Aurangabad's trusted fashion destination for men and women.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#D32F2F', // Red
+                        secondary: '#000000', // Black
+                        dark: '#1a1a1a',
+                        light: '#f5f5f5',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-white text-secondary antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-2xl font-bold tracking-tighter">
+                <img src="images/logo.jpg" alt="X Clothing's Logo" class="h-10 w-10 rounded-full object-cover">
+                <div><span class="text-secondary">X</span> <span class="text-primary">Clothing's</span></div>
+            </a>
+            <div class="hidden md:flex space-x-6 font-medium text-secondary">
+                <a href="index.html" class="hover:text-primary transition">Home</a>
+                <a href="about.html" class="text-primary font-bold transition">About</a>
+                <a href="collection.html" class="hover:text-primary transition">Collection</a>
+                <a href="contact.html" class="hover:text-primary transition">Contact</a>
+            </div>
+            <a href="https://wa.me/919970275553"
+                class="bg-primary text-white px-5 py-2 rounded-full font-semibold hover:bg-red-700 transition shadow-lg flex items-center gap-2">
+                <i class="fab fa-whatsapp"></i> Chat Now
+            </a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="bg-dark text-white pt-32 pb-16 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">About Us</h1>
+        <p class="text-gray-400 text-lg">Our Story & Commitment to Quality</p>
+    </header>
+
+    <!-- About Content -->
+    <section class="py-20 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Clothing Shop Interior" class="rounded-2xl shadow-2xl w-full object-cover h-[500px]">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-primary font-bold text-lg uppercase tracking-wider mb-2">Our Story</h2>
+                    <h3 class="text-4xl font-bold text-secondary mb-6">Aurangabad's Trusted Fashion Destination</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Located in the heart of Aurangabad at City Chowk, Lota Karanja Road, <strong>X
+                            Clothing's-N-Apparels</strong> has been a beacon of style and quality. We started with a
+                        simple mission: to provide the latest fashion trends to our local community at unbeatable
+                        prices.
+                    </p>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Our collection is carefully curated to ensure that whether you are looking for daily wear,
+                        office attire, or something special for a wedding or festival, you will find it here. We believe
+                        in building lasting relationships with our customers through trust and quality.
+                    </p>
+                    <div class="grid grid-cols-2 gap-6 mt-8">
+                        <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-primary">
+                            <h4 class="font-bold text-xl text-secondary">1000+</h4>
+                            <p class="text-sm text-gray-500">Happy Customers</p>
+                        </div>
+                        <div class="bg-white p-4 rounded-xl shadow-sm border-l-4 border-primary">
+                            <h4 class="font-bold text-xl text-secondary">Weekly</h4>
+                            <p class="text-sm text-gray-500">New Arrivals</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us (Reused) -->
+    <section class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12 text-secondary">Why Shop With Us?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div
+                    class="bg-light p-8 rounded-2xl text-center hover:bg-primary hover:text-white transition duration-300 group">
+                    <div
+                        class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-white group-hover:text-primary transition">
+                        <i class="fas fa-tshirt text-2xl text-primary group-hover:text-primary"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Latest Fashion</h3>
+                    <p class="text-gray-500 group-hover:text-white/90">Always updated with trending styles.</p>
+                </div>
+                <div
+                    class="bg-light p-8 rounded-2xl text-center hover:bg-primary hover:text-white transition duration-300 group">
+                    <div
+                        class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-white group-hover:text-primary transition">
+                        <i class="fas fa-tags text-2xl text-primary group-hover:text-primary"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Best Prices</h3>
+                    <p class="text-gray-500 group-hover:text-white/90">Unbeatable rates in Aurangabad.</p>
+                </div>
+                <div
+                    class="bg-light p-8 rounded-2xl text-center hover:bg-primary hover:text-white transition duration-300 group">
+                    <div
+                        class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-white group-hover:text-primary transition">
+                        <i class="fas fa-users text-2xl text-primary group-hover:text-primary"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Trusted Local</h3>
+                    <p class="text-gray-500 group-hover:text-white/90">Serving our community with pride.</p>
+                </div>
+                <div
+                    class="bg-light p-8 rounded-2xl text-center hover:bg-primary hover:text-white transition duration-300 group">
+                    <div
+                        class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-white group-hover:text-primary transition">
+                        <i class="fas fa-gem text-2xl text-primary group-hover:text-primary"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Premium Quality</h3>
+                    <p class="text-gray-500 group-hover:text-white/90">Only the best fabrics selected.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-8 border-t border-gray-800">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">&copy; 2024 X Clothing's-N-Apparels. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Button -->
+    <a href="https://wa.me/919970275553"
+        class="fixed bottom-20 md:bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition transform hover:scale-110 z-50 flex items-center justify-center w-16 h-16 animate-bounce">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Mobile Bottom Navigation -->
+    <div
+        class="fixed bottom-0 left-0 w-full bg-white/95 backdrop-blur-md border-t border-gray-200 z-50 md:hidden pb-safe">
+        <div class="flex justify-around items-center h-16">
+            <a href="index.html"
+                class="flex flex-col items-center justify-center w-full h-full text-gray-500 hover:text-primary transition-colors">
+                <i class="fas fa-home text-xl mb-1"></i>
+                <span class="text-[10px] font-medium uppercase tracking-wide">Home</span>
+            </a>
+            <a href="collection.html"
+                class="flex flex-col items-center justify-center w-full h-full text-gray-500 hover:text-primary transition-colors">
+                <i class="fas fa-tshirt text-xl mb-1"></i>
+                <span class="text-[10px] font-medium uppercase tracking-wide">Shop</span>
+            </a>
+            <a href="about.html"
+                class="flex flex-col items-center justify-center w-full h-full text-primary transition-colors">
+                <i class="fas fa-user text-xl mb-1"></i>
+                <span class="text-[10px] font-medium uppercase tracking-wide">About</span>
+            </a>
+            <a href="contact.html"
+                class="flex flex-col items-center justify-center w-full h-full text-gray-500 hover:text-primary transition-colors">
+                <i class="fas fa-envelope text-xl mb-1"></i>
+                <span class="text-[10px] font-medium uppercase tracking-wide">Contact</span>
+            </a>
+        </div>
+    </div>
+
+</body>
+
+</html>

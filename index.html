@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>X Clothing's-N-Apparels | Premium Fashion in Aurangabad</title>
+    <meta name="description"
+        content="Premium clothing for every occasion in Aurangabad. Latest designs, wedding wear, and daily fashion at X Clothing's-N-Apparels.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#D32F2F', // Red
+                        secondary: '#000000', // Black
+                        dark: '#1a1a1a',
+                        light: '#f5f5f5',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Outfit', sans-serif;
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('https://images.unsplash.com/photo-1441984904996-e0b6ba687e04?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body class="bg-white text-secondary antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-2xl font-bold tracking-tighter">
+                <img src="images/logo.jpg" alt="X Clothing's Logo" class="h-10 w-10 rounded-full object-cover">
+                <div><span class="text-secondary">X</span> <span class="text-primary">Clothing's</span></div>
+            </a>
+            <div class="hidden md:flex space-x-6 font-medium text-secondary">
+                <a href="index.html" class="text-primary font-bold transition">Home</a>
+                <a href="about.html" class="hover:text-primary transition">About</a>
+                <a href="collection.html" class="hover:text-primary transition">Collection</a>
+                <a href="contact.html" class="hover:text-primary transition">Contact</a>
+            </div>
+            <a href="https://wa.me/919970275553"
+                class="bg-primary text-white px-5 py-2 rounded-full font-semibold hover:bg-red-700 transition shadow-lg flex items-center gap-2">
+                <i class="fab fa-whatsapp"></i> Chat Now
+            </a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg h-screen flex items-center justify-center text-center text-white px-4 pt-16">
+        <div class="max-w-3xl animate-fade-in-up">
+            <span
+                class="inline-block py-1 px-3 rounded-full bg-primary/20 border border-primary text-primary-light text-sm font-semibold mb-4 backdrop-blur-sm">
+                Welcome to X Clothing's-N-Apparels
+            </span>
+            <h1 class="text-4xl md:text-6xl font-bold mb-4 leading-tight">
+                Premium Clothing for <br> <span class="text-primary">Every Occasion</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-200 mb-8 font-light">
+                Latest designs • Wedding wear • Daily fashion <br>
+                <span class="text-sm opacity-80">Located at City Chowk, Aurangabad</span>
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="collection.html"
+                    class="bg-primary text-white px-8 py-3 rounded-full font-bold text-lg hover:bg-red-700 transition transform hover:scale-105 shadow-xl">
+                    Visit Our Shop
+                </a>
+                <a href="https://wa.me/919970275553"
+                    class="bg-white text-secondary px-8 py-3 rounded-full font-bold text-lg hover:bg-gray-100 transition transform hover:scale-105 shadow-xl flex items-center justify-center gap-2">
+                    <i class="fab fa-whatsapp text-green-500"></i> Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (Teaser) -->
+    <section id="about" class="py-20 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col md:flex-row items-center gap-12">
+                <div class="md:w-1/2">
+                    <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Clothing Shop Interior" class="rounded-2xl shadow-2xl w-full object-cover h-[400px]">
+                </div>
+                <div class="md:w-1/2">
+                    <h2 class="text-primary font-bold text-lg uppercase tracking-wider mb-2">About Our Shop</h2>
+                    <h3 class="text-4xl font-bold text-secondary mb-6">Aurangabad's Trusted Fashion Destination</h3>
+                    <p class="text-gray-600 mb-6 leading-relaxed">
+                        Located in the heart of Aurangabad at City Chowk, X Clothing's-N-Apparels has been serving the
+                        community with the latest fashion trends. We pride ourselves on offering high-quality clothing
+                        for every occasion.
+                    </p>
+                    <a href="about.html"
+                        class="text-primary font-bold hover:text-red-700 transition flex items-center gap-2 group">
+                        Read Our Story <i class="fas fa-arrow-right transform group-hover:translate-x-1 transition"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section (Teaser) -->
+    <section id="collection" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <span class="text-primary font-bold text-sm uppercase tracking-wider">New Arrivals</span>
+                <h2 class="text-4xl font-bold text-secondary mt-2">Latest Collection</h2>
+                <div class="w-24 h-1 bg-primary mx-auto mt-4 rounded-full"></div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Card 1: T-Shirts -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg cursor-pointer">
+                    <div
+                        class="absolute top-4 left-4 z-10 bg-primary text-white text-xs font-bold px-3 py-1 rounded-full uppercase">
+                        Best Seller</div>
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="T-Shirts"
+                        class="w-full h-[400px] object-cover transition duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-90">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 p-6 w-full transform translate-y-2 group-hover:translate-y-0 transition duration-300">
+                        <h3 class="text-white text-2xl font-bold mb-1">T-Shirts</h3>
+                        <p class="text-gray-300 text-sm mb-4">Starting from ₹200</p>
+                        <a href="collection.html"
+                            class="block w-full bg-white text-secondary font-bold py-3 rounded-xl hover:bg-primary hover:text-white transition text-center">View
+                            Details</a>
+                    </div>
+                </div>
+
+                <!-- Card 2: Shirts -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="Shirts"
+                        class="w-full h-[400px] object-cover transition duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-90">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 p-6 w-full transform translate-y-2 group-hover:translate-y-0 transition duration-300">
+                        <h3 class="text-white text-2xl font-bold mb-1">Shirts</h3>
+                        <p class="text-gray-300 text-sm mb-4">Starting from ₹300</p>
+                        <a href="collection.html"
+                            class="block w-full bg-white text-secondary font-bold py-3 rounded-xl hover:bg-primary hover:text-white transition text-center">View
+                            Details</a>
+                    </div>
+                </div>
+
+                <!-- Card 3: Jeans -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg cursor-pointer">
+                    <div
+                        class="absolute top-4 left-4 z-10 bg-blue-600 text-white text-xs font-bold px-3 py-1 rounded-full uppercase">
+                        All Sizes Available</div>
+                    <img src="images/stylish_jeans.jpg" alt="Jeans"
+                        class="w-full h-[400px] object-cover transition duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-90">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 p-6 w-full transform translate-y-2 group-hover:translate-y-0 transition duration-300">
+                        <h3 class="text-white text-2xl font-bold mb-1">New Stylish Jeans</h3>
+                        <p class="text-gray-300 text-sm mb-4">Starting from ₹550</p>
+                        <a href="collection.html"
+                            class="block w-full bg-white text-secondary font-bold py-3 rounded-xl hover:bg-primary hover:text-white transition text-center">View
+                            Details</a>
+                    </div>
+                </div>
+
+                <!-- Card 4: 6 Pocket Pants -->
+                <div class="group relative overflow-hidden rounded-2xl shadow-lg cursor-pointer">
+                    <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80"
+                        alt="6 Pocket Pants"
+                        class="w-full h-[400px] object-cover transition duration-500 group-hover:scale-110">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent opacity-90">
+                    </div>
+                    <div
+                        class="absolute bottom-0 left-0 p-6 w-full transform translate-y-2 group-hover:translate-y-0 transition duration-300">
+                        <h3 class="text-white text-2xl font-bold mb-1">6 Pocket Pants</h3>
+                        <p class="text-gray-300 text-sm mb-4">Starting from ₹600</p>
+                        <a href="collection.html"
+                            class="block w-full bg-white text-secondary font-bold py-3 rounded-xl hover:bg-primary hover:text-white transition text-center">View
+                            Details</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <a href="collection.html"
+                    class="inline-flex items-center gap-2 border-2 border-secondary text-secondary px-8 py-3 rounded-full font-bold hover:bg-secondary hover:text-white transition">
+                    View Full Collection <i class="fas fa-arrow-right"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Stock Videos Section -->
+    <section class="py-20 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <i
+                    class="fab fa-instagram text-5xl text-transparent bg-clip-text bg-gradient-to-tr from-yellow-400 via-red-500 to-purple-500 mb-4"></i>
+                <h2 class="text-3xl font-bold text-secondary">Latest Stock Updates</h2>
+                <p class="text-gray-600 mt-2">Follow us on Instagram for daily new arrivals</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
+                <!-- Video Embed 1 -->
+                <div class="aspect-[9/16] bg-gray-200 rounded-xl overflow-hidden shadow-md">
+                    <!-- Replace 'VIDEO_ID' with your actual Instagram Reel ID (e.g., Cq...) -->
+                    <iframe src="https://www.instagram.com/p/DS2uokkDXsP/embed" width="100%" height="100%"
+                        frameborder="0" scrolling="no" allowtransparency="true" class="w-full h-full"></iframe>
+                </div>
+                <!-- Video Embed 2 -->
+                <div class="aspect-[9/16] bg-gray-200 rounded-xl overflow-hidden shadow-md">
+                    <iframe src="https://www.instagram.com/p/DPEyRSEjeDd/embed" width="100%" height="100%"
+                        frameborder="0" scrolling="no" allowtransparency="true" class="w-full h-full"></iframe>
+                </div>
+                <!-- Video Embed 3 -->
+                <div class="aspect-[9/16] bg-gray-200 rounded-xl overflow-hidden shadow-md">
+                    <iframe src="https://www.instagram.com/p/DSmO_nzE7qM/embed" width="100%" height="100%"
+                        frameborder="0" scrolling="no" allowtransparency="true" class="w-full h-full"></iframe>
+                </div>
+                <!-- Video Embed 4 -->
+                <div class="aspect-[9/16] bg-gray-200 rounded-xl overflow-hidden shadow-md">
+                    <iframe src="https://www.instagram.com/p/DTBVxakDQYG/embed" width="100%" height="100%"
+                        frameborder="0" scrolling="no" allowtransparency="true" class="w-full h-full"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="py-20 bg-secondary text-white">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-center mb-12">Why Choose X Clothing's?</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-dark p-8 rounded-2xl text-center hover:bg-primary transition duration-300 group">
+                    <div
+                        class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-white group-hover:text-primary transition">
+                        <i class="fas fa-tshirt text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Latest Fashion</h3>
+                    <p class="text-gray-400 group-hover:text-white/90">Always updated with trending styles.</p>
+                </div>
+                <div class="bg-dark p-8 rounded-2xl text-center hover:bg-primary transition duration-300 group">
+                    <div
+                        class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-white group-hover:text-primary transition">
+                        <i class="fas fa-tags text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Best Prices</h3>
+                    <p class="text-gray-400 group-hover:text-white/90">Unbeatable rates in Aurangabad.</p>
+                </div>
+                <div class="bg-dark p-8 rounded-2xl text-center hover:bg-primary transition duration-300 group">
+                    <div
+                        class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-white group-hover:text-primary transition">
+                        <i class="fas fa-users text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Trusted Local</h3>
+                    <p class="text-gray-400 group-hover:text-white/90">Serving our community with pride.</p>
+                </div>
+                <div class="bg-dark p-8 rounded-2xl text-center hover:bg-primary transition duration-300 group">
+                    <div
+                        class="w-16 h-16 bg-white/10 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-white group-hover:text-primary transition">
+                        <i class="fas fa-gem text-2xl"></i>
+                    </div>
+                    <h3 class="font-bold text-xl mb-2">Premium Quality</h3>
+                    <p class="text-gray-400 group-hover:text-white/90">Only the best fabrics selected.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location & Contact -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex flex-col lg:flex-row gap-12">
+                <div class="lg:w-1/2">
+                    <h2 class="text-3xl font-bold text-secondary mb-6">Visit Our Store</h2>
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary shrink-0">
+                                <i class="fas fa-map-marker-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg text-secondary">Address</h3>
+                                <p class="text-gray-600">City Chowk, Lota Karanja Road,<br>Aurangabad, Maharashtra</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary shrink-0">
+                                <i class="fas fa-phone-alt text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg text-secondary">Call Us</h3>
+                                <div class="flex flex-col gap-2 mt-1">
+                                    <a href="tel:9970275553" class="text-gray-600 hover:text-primary font-medium">📞
+                                        9970275553</a>
+                                    <a href="tel:7276105386" class="text-gray-600 hover:text-primary font-medium">📞
+                                        7276105386</a>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-4">
+                            <div
+                                class="w-12 h-12 bg-primary/10 rounded-full flex items-center justify-center text-primary shrink-0">
+                                <i class="fab fa-whatsapp text-xl"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-lg text-secondary">WhatsApp</h3>
+                                <a href="https://wa.me/919970275553"
+                                    class="text-gray-600 hover:text-primary font-medium">Chat for availability &
+                                    prices</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-1/2 h-[400px] bg-gray-200 rounded-2xl overflow-hidden shadow-lg">
+                    <!-- Google Map Embed -->
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3752.123456789012!2d75.32123456789012!3d19.88123456789012!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bdb987654321098%3A0x1234567890abcdef!2sCity%20Chowk%2C%20Aurangabad!5e0!3m2!1sen!2sin!4v1625123456789!5m2!1sen!2sin"
+                        width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-8 border-t border-gray-800">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">&copy; 2024 X Clothing's-N-Apparels. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Button -->
+    <a href="https://wa.me/919970275553"
+        class="fixed bottom-20 md:bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition transform hover:scale-110 z-50 flex items-center justify-center w-16 h-16 animate-bounce">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Mobile Bottom Navigation -->
+    <div
+        class="fixed bottom-0 left-0 w-full bg-white/95 backdrop-blur-md border-t border-gray-200 z-50 md:hidden pb-safe">
+        <div class="flex justify-around items-center h-16">
+            <a href="index.html"
+                class="flex flex-col items-center justify-center w-full h-full text-primary transition-colors">
+                <i class="fas fa-home text-xl mb-1"></i>
+                <span class="text-[10px] font-medium uppercase tracking-wide">Home</span>
+            </a>
+            <a href="collection.html"
+                class="flex flex-col items-center justify-center w-full h-full text-gray-500 hover:text-primary transition-colors">
+                <i class="fas fa-tshirt text-xl mb-1"></i>
+                <span class="text-[10px] font-medium uppercase tracking-wide">Shop</span>
+            </a>
+            <a href="about.html"
+                class="flex flex-col items-center justify-center w-full h-full text-gray-500 hover:text-primary transition-colors">
+                <i class="fas fa-user text-xl mb-1"></i>
+                <span class="text-[10px] font-medium uppercase tracking-wide">About</span>
+            </a>
+            <a href="contact.html"
+                class="flex flex-col items-center justify-center w-full h-full text-gray-500 hover:text-primary transition-colors">
+                <i class="fas fa-envelope text-xl mb-1"></i>
+                <span class="text-[10px] font-medium uppercase tracking-wide">Contact</span>
+            </a>
+        </div>
+    </div>
+
+</body>
+
+</html>

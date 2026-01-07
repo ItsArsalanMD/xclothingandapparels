@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Collection | X Clothing's-N-Apparels</title>
+    <meta name="description"
+        content="Explore the latest collection of men's and women's fashion at X Clothing's-N-Apparels.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#D32F2F', // Red
+                        secondary: '#000000', // Black
+                        dark: '#1a1a1a',
+                        light: '#f5f5f5',
+                    },
+                    fontFamily: {
+                        sans: ['Outfit', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+
+<body class="bg-white text-secondary antialiased">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 bg-white/90 backdrop-blur-md shadow-sm transition-all duration-300">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <a href="index.html" class="flex items-center gap-2 text-2xl font-bold tracking-tighter">
+                <img src="images/logo.jpg" alt="X Clothing's Logo" class="h-10 w-10 rounded-full object-cover">
+                <div><span class="text-secondary">X</span> <span class="text-primary">Clothing's</span></div>
+            </a>
+            <div class="hidden md:flex space-x-6 font-medium text-secondary">
+                <a href="index.html" class="hover:text-primary transition">Home</a>
+                <a href="about.html" class="hover:text-primary transition">About</a>
+                <a href="collection.html" class="text-primary font-bold transition">Collection</a>
+                <a href="contact.html" class="hover:text-primary transition">Contact</a>
+            </div>
+            <a href="https://wa.me/919970275553"
+                class="bg-primary text-white px-5 py-2 rounded-full font-semibold hover:bg-red-700 transition shadow-lg flex items-center gap-2">
+                <i class="fab fa-whatsapp"></i> Chat Now
+            </a>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="bg-dark text-white pt-32 pb-16 text-center">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">Men's Exclusive Collection</h1>
+        <p class="text-gray-400 text-lg">Stylish Jeans, T-Shirts, Shirts & More</p>
+    </header>
+
+    <!-- T-Shirts Section -->
+    <section id="t-shirts" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold text-secondary">T-Shirts Collection</h2>
+                <div class="h-1 flex-grow mx-6 bg-gray-100 rounded-full"></div>
+                <span class="text-primary font-bold">Starting ₹200</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- 8 Cards for T-Shirts -->
+                <!-- Card 1 -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="T-Shirt 1"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Classic White Tee</h3>
+                        <p class="text-gray-300 text-sm">₹200</p>
+                    </div>
+                </div>
+                <!-- Card 2 -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1581655353564-df123a1eb820?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="T-Shirt 2"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Graphic Print</h3>
+                        <p class="text-gray-300 text-sm">₹250</p>
+                    </div>
+                </div>
+                <!-- Card 3 -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="T-Shirt 3"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Black Essential</h3>
+                        <p class="text-gray-300 text-sm">₹220</p>
+                    </div>
+                </div>
+                <!-- Card 4 -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1576566588028-4147f3842f27?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="T-Shirt 4"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">V-Neck Style</h3>
+                        <p class="text-gray-300 text-sm">₹230</p>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1562157873-818bc0726f68?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="T-Shirt 5"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Striped Polo</h3>
+                        <p class="text-gray-300 text-sm">₹350</p>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="T-Shirt 6"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Plain Grey</h3>
+                        <p class="text-gray-300 text-sm">₹210</p>
+                    </div>
+                </div>
+                <!-- Card 7 -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1586363104862-3a5e2ab60d99?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="T-Shirt 7"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Urban Streetwear</h3>
+                        <p class="text-gray-300 text-sm">₹280</p>
+                    </div>
+                </div>
+                <!-- Card 8 -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1529374255404-311a2a4f1fd9?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="T-Shirt 8"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Sports Fit</h3>
+                        <p class="text-gray-300 text-sm">₹240</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shirts Section -->
+    <section id="shirts" class="py-16 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold text-secondary">Shirts Collection</h2>
+                <div class="h-1 flex-grow mx-6 bg-gray-200 rounded-full"></div>
+                <span class="text-primary font-bold">Starting ₹300</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- 8 Cards for Shirts -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Shirt 1"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">White Formal</h3>
+                        <p class="text-gray-300 text-sm">₹450</p>
+                    </div>
+                </div>
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Shirt 2"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Checkered Casual</h3>
+                        <p class="text-gray-300 text-sm">₹350</p>
+                    </div>
+                </div>
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Shirt 3"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Blue Oxford</h3>
+                        <p class="text-gray-300 text-sm">₹400</p>
+                    </div>
+                </div>
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1589310243389-96a5483213a8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Shirt 4"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Party Wear Print</h3>
+                        <p class="text-gray-300 text-sm">₹550</p>
+                    </div>
+                </div>
+                <!-- Card 5 -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1626497764746-6dc36546b388?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Shirt 5"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Linen Beige</h3>
+                        <p class="text-gray-300 text-sm">₹600</p>
+                    </div>
+                </div>
+                <!-- Card 6 -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Shirt 6"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Denim Shirt</h3>
+                        <p class="text-gray-300 text-sm">₹500</p>
+                    </div>
+                </div>
+                <!-- Card 7 -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1489987707025-afc232f7ea0f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Shirt 7"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Cotton Casual</h3>
+                        <p class="text-gray-300 text-sm">₹380</p>
+                    </div>
+                </div>
+                <!-- Card 8 -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1507679799987-c73779587ccf?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Shirt 8"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Office Stripe</h3>
+                        <p class="text-gray-300 text-sm">₹420</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Jeans Section -->
+    <section id="jeans" class="py-16 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold text-secondary">Jeans Collection</h2>
+                <div class="h-1 flex-grow mx-6 bg-gray-100 rounded-full"></div>
+                <span class="text-primary font-bold">Starting ₹499</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- 8 Cards for Jeans -->
+                <!-- Card 1: Classic Blue -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="images/classic_blue_jeans.jpg" alt="Classic Blue Jeans"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Classic Blue Regular</h3>
+                        <p class="text-gray-300 text-sm">₹600</p>
+                    </div>
+                </div>
+                <!-- Card 2: Plain Black -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="images/jeans_jet_black.jpg" alt="Plain Black Jeans"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Jet Black Plain</h3>
+                        <p class="text-gray-300 text-sm">₹650</p>
+                    </div>
+                </div>
+                <!-- Card 3: Plain Grey -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Grey Jeans"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Classic Grey</h3>
+                        <p class="text-gray-300 text-sm">₹650</p>
+                    </div>
+                </div>
+                <!-- Card 4: Dark Blue -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="images/dark_blue_straight.jpg" alt="Dark Blue Jeans"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Dark Blue Straight</h3>
+                        <p class="text-gray-300 text-sm">₹600</p>
+                    </div>
+                </div>
+                <!-- Card 5: Light Blue -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1555689502-c4b22d76c56f?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Light Blue Jeans"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Ice Blue Wash</h3>
+                        <p class="text-gray-300 text-sm">₹680</p>
+                    </div>
+                </div>
+                <!-- Card 6: Relaxed Fit -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="images/jeanlswhsk_iceblue.jpg" alt="Relaxed Fit Jeans"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Relaxed Fit</h3>
+                        <p class="text-gray-300 text-sm">₹600</p>
+                    </div>
+                </div>
+                <!-- Card 7: Navy Blue -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1605518216938-7c31b7b14ad0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Navy Jeans"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Navy Blue Plain</h3>
+                        <p class="text-gray-300 text-sm">₹580</p>
+                    </div>
+                </div>
+                <!-- Card 8: Black Slim -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1541099649105-f69ad21f3246?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Black Slim Jeans"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Carbon Black Slim</h3>
+                        <p class="text-gray-300 text-sm">₹650</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6 Pocket Pants Section -->
+    <section id="pants" class="py-16 bg-light">
+        <div class="container mx-auto px-4">
+            <div class="flex items-center justify-between mb-10">
+                <h2 class="text-3xl md:text-4xl font-bold text-secondary">6 Pocket Pants & Cargo</h2>
+                <div class="h-1 flex-grow mx-6 bg-gray-200 rounded-full"></div>
+                <span class="text-primary font-bold">Starting ₹599</span>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <!-- 8 Cards for Pants -->
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Pants 1"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Olive Cargo</h3>
+                        <p class="text-gray-300 text-sm">₹650</p>
+                    </div>
+                </div>
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1552374196-1ab2a1c593e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Pants 6"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Formal Trousers</h3>
+                        <p class="text-gray-300 text-sm">₹650</p>
+                    </div>
+                </div>
+                <div
+                    class="group relative overflow-hidden rounded-xl shadow-md cursor-pointer hover:shadow-xl transition-all duration-300">
+                    <img src="https://images.unsplash.com/photo-1473966968600-fa801b869a1a?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80"
+                        alt="Pants 3"
+                        class="w-full h-[350px] object-cover transition duration-500 group-hover:scale-110">
+                    <div class="absolute bottom-0 left-0 p-4 w-full bg-gradient-to-t from-black/80 to-transparent">
+                        <h3 class="text-white text-lg font-bold">Camouflage Print</h3>
+                        <p class="text-gray-300 text-sm">₹600</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-12">
+                <p class="text-gray-600 mb-4">Want to check availability or price?</p>
+                <a href="https://wa.me/919970275553"
+                    class="inline-flex items-center gap-2 bg-primary text-white px-8 py-3 rounded-full font-bold hover:bg-red-700 transition shadow-lg">
+                    Inquire on WhatsApp <i class="fab fa-whatsapp"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-8 border-t border-gray-800">
+        <div class="container mx-auto px-4 text-center">
+            <p class="text-gray-400">&copy; 2024 X Clothing's-N-Apparels. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Sticky WhatsApp Button -->
+    <a href="https://wa.me/919970275553"
+        class="fixed bottom-20 md:bottom-6 right-6 bg-green-500 text-white p-4 rounded-full shadow-2xl hover:bg-green-600 transition transform hover:scale-110 z-50 flex items-center justify-center w-16 h-16 animate-bounce">
+        <i class="fab fa-whatsapp text-3xl"></i>
+    </a>
+
+    <!-- Mobile Bottom Navigation -->
+    <div
+        class="fixed bottom-0 left-0 w-full bg-white/95 backdrop-blur-md border-t border-gray-200 z-50 md:hidden pb-safe">
+        <div class="flex justify-around items-center h-16">
+            <a href="index.html"
+                class="flex flex-col items-center justify-center w-full h-full text-gray-500 hover:text-primary transition-colors">
+                <i class="fas fa-home text-xl mb-1"></i>
+                <span class="text-[10px] font-medium uppercase tracking-wide">Home</span>
+            </a>
+            <a href="collection.html"
+                class="flex flex-col items-center justify-center w-full h-full text-primary transition-colors">
+                <i class="fas fa-tshirt text-xl mb-1"></i>
+                <span class="text-[10px] font-medium uppercase tracking-wide">Shop</span>
+            </a>
+            <a href="about.html"
+                class="flex flex-col items-center justify-center w-full h-full text-gray-500 hover:text-primary transition-colors">
+                <i class="fas fa-user text-xl mb-1"></i>
+                <span class="text-[10px] font-medium uppercase tracking-wide">About</span>
+            </a>
+            <a href="contact.html"
+                class="flex flex-col items-center justify-center w-full h-full text-gray-500 hover:text-primary transition-colors">
+                <i class="fas fa-envelope text-xl mb-1"></i>
+                <span class="text-[10px] font-medium uppercase tracking-wide">Contact</span>
+            </a>
+        </div>
+    </div>
+
+</body>
+
+</html>
